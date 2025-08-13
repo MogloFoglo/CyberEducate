@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Challenge</title>
+</head>
+<body>
+<h1>Cryptography Challenge</h1>
+<p>Decrypt this message (Caesar Shift +3):</p>
+<p><b th:text="${cipherText}"></b></p>
+<form method="post" action="/challenge">
+    <input type="text" name="answer" placeholder="Your answer here" required>
+    <button type="submit">Submit</button>
+</form>
+</body>
+</html>

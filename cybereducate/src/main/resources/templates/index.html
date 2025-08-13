@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>CyberEducate</title>
+</head>
+<body>
+<h1>CyberEducate</h1>
+<p>Your Score: <span th:text="${score}"></span></p>
+<a href="/challenge">Start Challenge</a>
+<p th:if="${result}" th:text="${result}"></p>
+</body>
+</html>
